@@ -85,8 +85,9 @@ Compile the Code
 
  5. **Developing Without Building UMOG**
     There is an alternative that allows for quick development without having to compile the project at every single step. For this to work, you need to:
-    1. Run ``python setup.py --clean``. To fully clean the project.
-    2. Run ``python setup.py --pyximport``.
+
+    - Run ``python setup.py --clean``. To fully clean the project.
+    - Run ``python setup.py --pyximport``.
 
  The `--pyximport` allows for rapid development of Cython modules. Keep in mind that  `import pyximport` and  `pyximport.install()` must be declared before importing the Cython modules. 
 
@@ -104,8 +105,8 @@ The ``setup.py`` file has a few command line arguments:
      
  - **`--pyximport`**
      For building Cython modules during development without explicitly running `setup.py` after each change. Unomments the following across all files:
-  - `import pyximport`
-  - `pyximport.install()`
+    - `import pyximport`
+    - `pyximport.install()`
 
  - **`--export`**
      Creates a redistributable zip file. Currently under development.
