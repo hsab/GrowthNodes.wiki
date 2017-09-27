@@ -5,3 +5,11 @@ A common example of a node tree using this node is:
 The texture for A and A' is:
 
 [[/images/B_spot1.png|ALT TEXT]]
+
+The texture for B and B' is the default magic texture from blender.
+
+Make sure to set the path's for the output images in the save texture nodes.
+
+In general this plugin tries to not modify the inputs to the nodetree. So in this case the Set Nodes just set the image for the next iteration of the node tree but not the Blender Texture or Image.
+
+When adjusting the values in this node it is easy to make the reaction quickly use up one of the reactants. See 
