@@ -12,4 +12,4 @@ Make sure to set the path's for the output images in the save texture nodes.
 
 In general this plugin tries to not modify the inputs to the nodetree. So in this case the Set Nodes just set the image for the next iteration of the node tree but not the Blender Texture or Image.
 
-When adjusting the values in this node it is easy to make the reaction quickly use up one of the reactants. See 
+When adjusting the values in this node it is easy to make the reaction quickly use up one of the reactants. See [https://mrob.com/pub/comp/xmorphia/pearson-classes.html](https://mrob.com/pub/comp/xmorphia/pearson-classes.html) for a classification of reaction diffusion systems. This should also give some guidance for selecting values for kill(k) and feed(f).
