@@ -1,4 +1,4 @@
-Setup Environment for UMOG
+Setup Environment for UMOG on Windows
 ============================
 
 Download the Source Code
