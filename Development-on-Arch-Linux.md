@@ -9,7 +9,10 @@ sudo pacman -S cython python-numpy
 cd /usr/share/blender/2.79/scripts/addons_contrib/
 sudo chown -R you .
 git clone https://github.com/hsab/UMOG.git
-cd UMOG
+cd UMOG/umog_addon/packages/
+chmod +x install.sh
+./install.sh
+cd ../..
 python setup.py --noversioncheck --pyximport
 ```
 
