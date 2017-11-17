@@ -4,4 +4,6 @@ This node has a single parameter Iso Level. Iso Level controls which portions of
 A node tree where the Iso Level can determine the mesh returned is shown below, Texture is a distorted noise texture.
 [[/images/ConvertToMesh/All.png|ALT TEXT]]
 
+[[/images/ConvertToMesh/iso50.png|ALT TEXT]]
+
  
