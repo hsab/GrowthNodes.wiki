@@ -8,5 +8,5 @@ The output for A follows.
 The output for B follows.
 
 [[/images/Textures/ReactionDiffusion/B.png|ALT TEXT]]
-
+ 
 When adjusting the values in this node it is easy to make the reaction quickly use up one of the reactants. See [https://mrob.com/pub/comp/xmorphia/pearson-classes.html](https://mrob.com/pub/comp/xmorphia/pearson-classes.html) for a classification of reaction diffusion systems. This should also give some guidance for selecting values for kill(k) and feed(f).
