@@ -3,4 +3,4 @@ This node takes two voxels and performs a number of reaction diffusion steps bef
 
 One of the saved slices of the output.
 
-[[/images/Voxels/ReactionDIffusion/img0_116.png|ALT TEXT]]
+[[/images/Voxels/ReactionDiffusion/img0_116.png|ALT TEXT]]
