@@ -8,7 +8,7 @@ All code is for a bash terminal; make sure to replace you with your username. Th
 sudo pacman -S cython python-numpy alembic
 cd /usr/share/blender/2.79/scripts/addons_contrib/
 sudo chown -R you .
-#go whereever you want to build the plugin
+#go wherever you want to build the plugin
 git clone https://github.com/hsab/UMOG.git
 #run this it will fail but generate the config file used in the next command
 python setup.py --noversioncheck
